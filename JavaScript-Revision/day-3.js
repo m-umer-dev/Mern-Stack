@@ -21,3 +21,23 @@ for (let i = 1; i <= 100; i++) {
   sum += i;
 }
 console.log(sum);
+
+for (let i = 1; i <= 20; i++) {
+  if (i === 5) {
+    continue;
+  } else if (i === 15) {
+    break;
+  }
+
+  console.log(i);
+}
+
+for (let i = 1; i <= 5; i++) {
+  let pattern = "";
+
+  for (let j = 1; j <= i; j++) {
+    pattern += "*";
+  }
+
+  console.log(pattern);
+}
